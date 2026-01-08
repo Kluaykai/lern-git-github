@@ -1,31 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>ตำราลับ เมนูเงินล้าน</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+        }
+    </style>
 </head>
+<body>
 
-    <h1>ตำราลับ เมนูเงินล้านนนน</h1>
-    <h2>เพื่อนๆพากันมาดูสูตรลับเอาไว้ทำกืนหรือทำขายเร็ว เราได้รวบรวมสูตรเหล่านี้มาให้ทุกคนได้ชมกัน</h2>
-    <span>cookpad มุ่งเน้นให้การทำอาหารเองที่บ้านเป็นเรื่องง่ายเเละสนุกมากยิ่งขึ้ยเพราะการทำอาหารเป็นผลดีต่อตัว้ราเเละคนรอบข้างมาเราสนับสนุนให้คนมารักการทไอาหารกันทั่วโลกนะครับ</span>
-<hr>
-    <a href="menu1.html">ข้าวต้ม</a>
-    <h3>ภูมิ เลี้ยงไก่</h3>
-    <span>ข้าวต้มเป็นสิ่งทุกคนกินอยู่เเล้วเราจะพามาทำข้าวต้มหมูสูตรพิเศษเเสนอร่อยเเละทำง่ายย</span>
-<hr>
-    <a href="menu2.html">ขนมกล้วย</a>
-    <h3>พีชเ ลี้ยงหมู</h3>
-    <span>ขนมที่ทำง่ายเเละราคาถูกจะมีที่ไหนที่นี่ไงคลิกเลย</span>
-<hr>
-    <a href="menu3.html">ไก่ต้มน้ำปลา</a>
-    <h3>สิน เลี้ยงนก</h3>
-    <span>ไก่เเซ่บๆนัวๆบอกเลยจ๊วด</span>
-<hr>
-    <a href="https://cookpad.com/th">มาดูดมนูใหม่ๆมา</a>
-    <button>คลิกฉันสิเตง!!</button>
-    <button>กดฉันหน่อยฉันอยากโดนกดด</button>
-    <a href="https://macua888.ink/">พนันออนไลน์</a>
-</body>
-<img src="picture/h1.jpg" alt="">
-</html>
+    <div class="container my-5">
+        <div class="text-center mb-5 p-4 bg-white rounded-3 shadow-sm border">
+            <img src="picture/h1.jpg" class="img-fluid rounded mb-4" alt="Banner Image" style="max-height: 300px; object-fit: cover; width: 100%;">
+            
+            <h1 class="display-4 fw-bold text-primary">ตำราลับ เมนูเงินล้านนนน</h1>
+            <p class="lead text-secondary">เพื่อนๆ พากันมาดูสูตรลับเอาไว้ทำกินหรือทำขายเร็ว เราได้รวบรวมสูตรเหล่านี้มาให้ทุกคนได้ชมกัน</p>
+            <hr class="my-4">
+            <p class="text-muted">
+                Cookpad มุ่งเน้นให้การทำอาหารเองที่บ้านเป็นเรื่องง่ายและสนุกมากยิ่งขึ้น 
+                เพราะการทำอาหารเป็นผลดีต่อตัวเราและคนรอบข้าง เราสนับสนุนให้คนมารักการทำอาหารกันทั่วโลกนะครับ
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body text-center">
+                        <h3 class="card-title text-success">ข้าวต้ม</h3>
+                        <h6 class="card-subtitle mb-3 text-muted">โดย ภูมิ เลี้ยงไก่</h6>
+                        <p class="card-text">ข้าวต้มเป็นสิ่งทุกคนกินอยู่แล้ว เราจะพามาทำข้าวต้มหมูสูตรพิเศษแสนอร่อยและทำง่ายย</p>
+                        <a href="menu1.html" class="btn btn-outline-success w-100">ดูสูตรลับ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body text-center">
+                        <h3 class="card-title text-warning">ขนมกล้วย</h3>
+                        <h6 class="card-subtitle mb-3 text-muted">โดย พีช เลี้ยงหมู</h6>
+                        <p class="card-text">ขนมที่ทำง่ายและราคาถูก จะมีที่ไหนที่นี่ไงคลิกเลย</p>
+                        <a href="menu2.html" class="btn btn-outline-warning w-100 text-dark">ดูสูตรลับ</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-body text-center">
+                        <h3 class="card-title text-danger">ไก่ต้มน้ำปลา</h3>
+                        <h6 class="card-subtitle mb-3 text-muted">โดย สิน เลี้ยงนก</h6>
+                        <p class="card-text">ไก่แซ่บๆ นัวๆ บอกเลยจ๊วดดดด</p>
+                        <a href="menu3.html" class="btn btn-outline-danger w-100">ดูสูตรลับ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-5 text-center">
+            <h4 class="mb-3">สนใจดูเพิ่มเติม?</h4>
+            <div class="d-flex justify-content-center gap-2 flex-wrap">
+                <a href="https://
